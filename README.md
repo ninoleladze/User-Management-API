@@ -1,5 +1,7 @@
 # User Management API
 
+[![Build](https://github.com/ninoleladze/User-Management-API/actions/workflows/build.yml/badge.svg)](https://github.com/ninoleladze/User-Management-API/actions/workflows/build.yml)
+
 This project is part of the **Peer‑graded Assignment: Building a Simple API with Copilot**.  
 It demonstrates how to build and enhance a simple ASP.NET Core API with CRUD operations, validation, middleware, and Swagger documentation.
 
